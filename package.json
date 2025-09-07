@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "tests": "npx playwright test",
-    "test:specific": "npx playwright test --grep fixtures.spec.js",
+    "test:specific": "npx playwright test --grep fileName.spec.js",
     "test:tag": "npx playwright test --grep @tagName",
     "report": "npx playwright show-report"
   },
@@ -13,7 +13,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.49.1",
-    "@types/node": "^22.10.2"
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^22.18.1"
   }
 }
