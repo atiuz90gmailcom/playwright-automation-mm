@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "tests": "npx playwright test",
-    "test:specific": "npx playwright test --grep fileName.spec.js",
+    "test:specific": "npx playwright test --grep locator-object-methods.spec.js",
     "test:tag": "npx playwright test --grep @tagName",
     "report": "npx playwright show-report"
   },
@@ -13,7 +13,10 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.55.0",
-    "@types/node": "^22.18.1"
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.4.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.1.0"
   }
 }
