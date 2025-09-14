@@ -9,9 +9,9 @@ export default defineConfig({
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
-  retries: 0,
+  retries: 1,
   /* Opt out of parallel tests on CI. */
-  workers: 1,
+  workers: 3,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
@@ -20,9 +20,10 @@ export default defineConfig({
     //baseURL: 'http://exampleBaseUrl.com',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    //trace: 'on-first-retry',
+    trace: 'on-first-retry',
     headless: false,
-    video: {mode: 'on', size: { width: 1920, height: 1080 }},
+    video: {mode: 'on-first-retry', size: { width: 1920, height: 1080 }},
+    screenshot: 'on-first-failure'
     
   },
 

@@ -1,7 +1,7 @@
 import {test} from "@playwright/test";
 
 /*
-test("Simple google test", async ({page}) => {
+test("Simple google test @t1", async ({page}) => {
     // test codes
     await page.goto("https://www.google.com");
 
@@ -20,6 +20,7 @@ test("Simple google test", async ({page}) => {
 
 });
 */
+
 /*
 <textarea class="gLFyf" aria-controls="Alh6id" aria-owns="Alh6id" autofocus="" title="Search" 
 value="" jsaction="paste:puy29d;" aria-label="Search" placeholder="" aria-autocomplete="both" 
