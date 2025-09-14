@@ -20,13 +20,15 @@ export default defineConfig({
     //baseURL: 'http://exampleBaseUrl.com',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    trace: 'on-first-retry',
+    //trace: 'on-first-retry',
     headless: false,
+    video: {mode: 'on', size: { width: 1920, height: 1080 }},
+    
   },
 
   /* Configure projects for major browsers */
   projects: [
-    
+
     {
       name: 'chromium',
       use: { 
@@ -35,7 +37,16 @@ export default defineConfig({
       },
     },
 
-/*    
+/*  
+
+ {
+      name: 'Google Chrome',
+      use: { 
+        ...devices['Desktop Chrome'],
+        channel: 'chrome',
+        viewport: {width: 1900, height: 1080} 
+      },
+    },
     {
       name: 'firefox',
       use: { 
@@ -57,11 +68,11 @@ export default defineConfig({
     //{
     //   name: 'Mobile Chrome',
     //   use: { ...devices['Pixel 5'] },
-    // },
-    //{
-    //   name: 'Mobile Safari',
-    //   use: { ...devices['iPhone 15'] },
     //},
+    //{
+    //  name: 'Mobile Safari',
+    //   use: { ...devices['iPhone 15'] },
+   //},
 
     
     /* Test against branded browsers. */
