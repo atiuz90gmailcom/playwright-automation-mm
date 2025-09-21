@@ -82,6 +82,11 @@ test.describe("Start Application Page Test Group", () => {
 
     await page.waitForTimeout(3000);
 
+    await expect(firstNameInputField).toHaveValue("Muhtar");
+    await expect(lastNameInputField).toHaveValue("Mahmut");
+    await expect(emailInputField).toHaveValue("muhtarmahmut@example.com");
+    await expect(phoneNumberInputField).toHaveValue("555-123-4567");
+
 
 
   });
