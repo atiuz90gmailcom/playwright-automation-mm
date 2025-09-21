@@ -18,7 +18,7 @@ Steps:
 
 	1. Ensure the user is on the enrollment page.
 
-	2. Verify that Stepper 1 is visible and its color is blue.
+	2. Verify that Stepper 1 color is blue.
 
 	3. Enter the personal details.
 
