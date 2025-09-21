@@ -34,15 +34,18 @@ test.describe("Payment Plans Test Group @sep02", () => {
     let step2StepperCircle = page.locator("//div[@class='step-circle' and span[text()='2']]");
 
     await expect(step2StepperCircle).toHaveCSS("background-color", "rgb(1, 201, 255)");
-
     await expect(step1StepperCircle).toHaveCSS("background-color", "rgb(172, 245, 138)");
 
   });
 
 
   test("Verify that the Next button is disabled by default.", async ({ page }) => {
+
+    let inactiveNextButton = page.locator("//button[text()='Next']");
+    await expect(inactiveNextButton).toBeDisabled();
     
   });
+  
 
   test("Verify that the Next button becomes enabled when a payment plan is selected", async ({ page }) => {
     
