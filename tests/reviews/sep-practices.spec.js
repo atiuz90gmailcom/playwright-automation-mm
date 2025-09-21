@@ -38,7 +38,7 @@ test.describe("Start Application Page Test Group", () => {
    
     let step1StepperCircle = page.locator("//div[@class='step-circle' and span[text()='1']]");
 
-    expect(step1StepperCircle).toHaveCSS("background-color", "rgb(1, 201, 255)");
+    await expect(step1StepperCircle).toHaveCSS("background-color", "rgb(1, 201, 255)");
 
     let firstNameInputField = page.locator("//input[@formcontrolname='firstName']");
     await firstNameInputField.fill("Muhtar");
@@ -60,7 +60,7 @@ test.describe("Start Application Page Test Group", () => {
     let nextButton = page.locator("//button[@type='submit']");
     await nextButton.click();
 
-    expect(step1StepperCircle).toHaveCSS("background-color", "rgb(172, 245, 138)");
+    await expect(step1StepperCircle).toHaveCSS("background-color", "rgb(172, 245, 138)");
 
 
   });
@@ -68,6 +68,20 @@ test.describe("Start Application Page Test Group", () => {
 
   test("Verify that personal input fields are enabled and accept user input.", async ({ page }) => {
    
+    let firstNameInputField = page.locator("//input[@formcontrolname='firstName']");
+    await firstNameInputField.fill("Muhtar");
+
+    let lastNameInputField = page.locator("//input[@formcontrolname='lastName']");
+    await lastNameInputField.fill("Mahmut");
+
+    let emailInputField = page.locator("//input[@formcontrolname='email' and @type='email']");
+    await emailInputField.fill("muhtarmahmut@example.com");
+
+    let phoneNumberInputField = page.locator("//input[@formcontrolname='phoneNumber']");
+    await phoneNumberInputField.fill("555-123-4567");
+
+    await page.waitForTimeout(3000);
+
 
 
   });
