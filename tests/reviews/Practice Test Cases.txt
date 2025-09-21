@@ -78,7 +78,6 @@ Steps:
 	4. Verify that the active Next button is displayed and enabled.
 
 
-
 Test Case: Verify Clicking the active next button will change the stepper 2 color to green
 
 Steps:
