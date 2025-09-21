@@ -1,4 +1,4 @@
-import { test } from "@playwright/test";
+import { test, expect } from "@playwright/test";
 
 test.describe("Payment Plans Test Group @sep02", () => {
 
@@ -26,10 +26,17 @@ test.describe("Payment Plans Test Group @sep02", () => {
         await page.waitForTimeout(3000);
 
     });
-    
+
 
   test("Verify that Step 2 stepper is blue and Step 1 stepper is green.", async ({ page }) => {
     
+    let step1StepperCircle = page.locator("//div[@class='step-circle' and span[text()='1']]");
+    let step2StepperCircle = page.locator("//div[@class='step-circle' and span[text()='2']]");
+
+    await expect(step2StepperCircle).toHaveCSS("background-color", "rgb(1, 201, 255)");
+
+    await expect(step1StepperCircle).toHaveCSS("background-color", "rgb(172, 245, 138)");
+
   });
 
 
