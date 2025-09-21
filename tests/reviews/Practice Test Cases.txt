@@ -119,3 +119,7 @@ Steps:
 
 	4. Verify that the entered card details are correctly displayed in the respective input fields.
 
+
+Test Case: Verify that by default the terms and conditions check box is unchecked and paybutton is disabled.
+
+Test Case: Verify that the paybutton will be activated when the check box is checked
