@@ -24,8 +24,6 @@ Jenkins assignment: (After the project implementation week)
     HEADLESS EXECUTION
 
 
-Class starts at 10:05 AM EST
-
 
 API Testing Automation tools:
     RestAssured
@@ -36,3 +34,14 @@ API Testing Automation tools:
 
 
 
+=================================
+
+
+TASK: Send get request and verify the status code, conten-type and Json body
+    step1: The baseURL is set to http://example.com
+    step2: user sends GET request  to /exampleEndPoint
+    step3: verify status code is 200
+    step4: verify content type is application/json
+    step4: verify the total json object is 1
+    step5: verify firstName is Josh
+    step5: verify lastName is Jeremy
