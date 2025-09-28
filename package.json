@@ -7,6 +7,9 @@
     "tests": "npx playwright test",
     "test:specific": "npx playwright test --grep fileName.spec.js",
     "test:tag": "npx playwright test --grep @sep02",
+    "test:some": "npx playwright test --grep @smoke",
+    "test:regression": "npx playwright test --grep @regression",
+
     "report": "npx playwright show-report"
   },
   "keywords": [],
