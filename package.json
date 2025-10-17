@@ -9,15 +9,13 @@
     "test:tag": "npx playwright test --grep @fixture",
     "test:some": "npx playwright test --grep @smoke",
     "test:regression": "npx playwright test --grep @regression",
-
     "report": "npx playwright show-report"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.55.0",
-    "@types/node": "^24.4.0"
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.8.1"
   }
-
 }
